@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.venv/
+sea_level_plot.png
